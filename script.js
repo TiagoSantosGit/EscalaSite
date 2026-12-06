@@ -5,7 +5,7 @@ const versions = ['nvi', 'acf']
 const version = getRandom(2) == 0 ? versions[0] : versions[1]
 
 getAPI({
-    url: `https://www.abibliadigital.com.br/api/verses/${version}/random`,
+    url: `https://abibliadigital.api.br/api/verses/${version}/random`,
     method: "get",
     headers: {
         "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdHIiOiJTYXQgSmFuIDE3IDIwMjYgMjM6MzE6MzUgR01UKzAwMDAudGlhZ29zYW50b3NwbnpAaG90bWFpbC5jb20iLCJpYXQiOjE3Njg2OTI2OTV9.Zuf29-vxDrDyJhqlOhNk0W3tFoDab9L3wv6uTUOZBYE"
