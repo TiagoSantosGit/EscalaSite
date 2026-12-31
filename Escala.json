@@ -48,18 +48,6 @@
     "obreiroOfertaMaquininha": "Lene - Éder - João Lima - Rafael"
   },
   {
-    "dataHoraId": "2027-01-01T19:30:00",
-    "nomeTipoCulto": "Culto normal",
-    "idCongregacao": 1,
-    "cultoDeSantaCeia": false,
-    "dataHoraCulto": "01/01 sexta 19:30",
-    "obreiroPonto1": "Jefferson",
-    "obreiroPonto2": "-",
-    "obreiroPonto3": "Isaias Pereira - Ronaldo Moital",
-    "obreiroOferta": "Isaias Manoel - Ariadne",
-    "obreiroOfertaMaquininha": "-"
-  },
-  {
     "dataHoraId": "2027-01-03T10:00:00",
     "nomeTipoCulto": "Culto normal",
     "idCongregacao": 1,
@@ -67,8 +55,8 @@
     "dataHoraCulto": "03/01 domingo 10:00",
     "obreiroPonto1": "Izaias Santos",
     "obreiroPonto2": "João Lima - Alanês",
-    "obreiroPonto3": "Luiz - Rafael",
-    "obreiroOferta": "João Lima - Alanês - Gisele - Miriam",
+    "obreiroPonto3": "Rafael - Luiz",
+    "obreiroOferta": "João Lima - Alanês - Miriam - Gisele",
     "obreiroOfertaMaquininha": "Lene - Fabio - Éder - Hudson"
   },
   {
@@ -78,10 +66,10 @@
     "cultoDeSantaCeia": false,
     "dataHoraCulto": "03/01 domingo 18:30",
     "obreiroPonto1": "Isaias Pereira",
-    "obreiroPonto2": "Hudson - Tiago",
-    "obreiroPonto3": "Luiz - Ronaldo Moital",
-    "obreiroOferta": "Hudson - Aline - Tiago - Cilene",
-    "obreiroOfertaMaquininha": "João Lima - Edivan - Izaias Santos - Éder"
+    "obreiroPonto2": "Tiago - Hudson",
+    "obreiroPonto3": "Ronaldo Moital - Luiz",
+    "obreiroOferta": "Aline - Tiago - Cilene - Hudson",
+    "obreiroOfertaMaquininha": "Edivan - Izaias Santos - Éder - João Lima"
   },
   {
     "dataHoraId": "2027-01-06T19:30:00",
@@ -91,8 +79,8 @@
     "dataHoraCulto": "06/01 quarta 19:30",
     "obreiroPonto1": "Tiago",
     "obreiroPonto2": "-",
-    "obreiroPonto3": "Jefferson - Edivan",
-    "obreiroOferta": "Miriam - João Lucas",
+    "obreiroPonto3": "Edivan - Jefferson",
+    "obreiroOferta": "João Lucas - Miriam",
     "obreiroOfertaMaquininha": "-"
   },
   {
@@ -127,8 +115,8 @@
     "dataHoraCulto": "13/01 quarta 19:30",
     "obreiroPonto1": "Isaias Manoel",
     "obreiroPonto2": "-",
-    "obreiroPonto3": "Luiz - Hudson",
-    "obreiroOferta": "Miriam - Lene",
+    "obreiroPonto3": "Hudson - Luiz",
+    "obreiroOferta": "Lene - Miriam",
     "obreiroOfertaMaquininha": "-"
   },
   {
